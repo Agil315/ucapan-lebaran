@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ucapan lebaran</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- 💖 POPUP -->
+    <div class="popup-overlay" id="popup">
+      <div class="popup-box">
+        <h2>💖 Terimakasih 💖</h2>
+        <p>Makasih ya udah maafin aku 🥺❤️</p>
+        <button id="closePopup">Tutup</button>
+      </div>
+    </div>
+    <audio id="music" loop>
+      <source src="takbiran.mp3" type="audio/mp3" />
+    </audio>
+
+    <div class="bg"></div>
+
+    <div class="rain"></div>
+
+    <div class="container">
+      <!-- SLIDE 1 -->
+      <div class="slide active">
+        <div class="avatar">🐼</div>
+        <div class="text-box" id="text1"></div>
+        <button class="next-btn">Geser 👉</button>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="slide">
+        <div class="avatar">🧸</div>
+        <div class="text-box" id="text2"></div>
+        <button class="next-btn">Geser 👉</button>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="slide">
+        <div class="avatar">🐼</div>
+        <div class="text-box" id="text3"></div>
+        <button class="next-btn">Geser 👉</button>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="slide">
+        <div class="avatar">🐻</div>
+        <div class="text-box">
+          <p>Mau maafin aku nggak? 🥺</p>
+
+          <div class="btn-group">
+            <button class="yes">Mau 🙏</button>
+            <button class="no">Gamau 😝</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
